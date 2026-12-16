@@ -1,0 +1,18 @@
+/* Gift page shares the site's palette and typography. */
+.regalo-pagina { --pacco:#992a35; --fuoco:#17334d }
+.regalo { max-width:760px; padding-top:32px; padding-bottom:64px; overflow-wrap:anywhere }
+.regalo h1 { max-width:20ch; font-size:clamp(36px,8vw,60px) }
+.regalo p { max-width:52ch }
+#mittente { font-size:24px; font-weight:600 }
+.azioni { display:flex; flex-direction:column; align-items:flex-start; gap:16px; margin-block:24px }
+.secondario-link { display:inline-flex; align-items:center; min-height:48px; font-weight:600 }
+.regalo .bottone { margin:0; max-width:100%; min-height:48px }
+.regalo .bottone:hover { background:var(--carta-2); text-decoration:underline }
+.regalo .bottone:active { background:var(--bordo) }
+.regalo a:focus-visible, .regalo-pagina .marchio:focus-visible { outline:3px solid var(--fuoco); outline-offset:5px }
+[hidden] { display:none !important }
+.pacco { position:relative; width:160px; height:136px; border-radius:12px; background:var(--pacco); margin-block:24px 40px }
+.pacco::before { content:""; position:absolute; inset:0 66px; background:var(--oro) }
+.pacco::after { content:""; position:absolute; inset:55px 0; background:var(--oro) }
+.pacco span { position:absolute; width:80px; height:32px; border:10px solid var(--oro); border-radius:50%; top:-26px; left:40px }
+@media (min-width:700px) { .regalo { padding-top:48px } }

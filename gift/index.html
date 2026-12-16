@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>A Christmas gift · AR Tree</title>
+  <link rel="icon" href="../assets/icona.png">
+  <link rel="stylesheet" href="../stile.css">
+  <link rel="stylesheet" href="gift.css">
+  <script type="module" src="gift.js"></script>
+</head>
+<body class="regalo-pagina">
+  <header class="testata cornice"><a class="marchio" href="../"><img src="../assets/icona.png" width="44" height="44" alt="">AR Tree</a></header>
+  <main class="cornice regalo" id="contenuto">
+    <div class="pacco" aria-hidden="true"><span></span></div>
+    <h1 id="titolo">🎁 You received a Christmas gift!</h1>
+    <p id="mittente" hidden></p>
+    <p id="stato" role="status">Checking your gift…</p>
+    <div class="azioni">
+      <a id="apri" class="bottone" hidden>Open your gift in the app</a>
+      <a id="scarica" class="secondario-link" href="https://apps.apple.com/app/id6845298006" rel="noreferrer">Download AR Tree for free</a>
+    </div>
+    <p id="installa">After installing, return here and tap “Open your gift in the app” again.</p>
+    <p id="privacy" class="secondario">Your gift stays in the link. We don’t save it. Share the link only with people you choose.</p>
+    <noscript><p>JavaScript is needed to read the gift on this device. Enable it and reload this page. AR Tree is also available on the App Store.</p></noscript>
+  </main>
+</body>
+</html>
